@@ -17,7 +17,7 @@
         "hurah/logger": "^v1"
     },
     "require-dev": {
-        "phpunit/phpunit": "^9.3@dev"
+        "phpunit/phpunit": "^9.3@dev || ^12.0"
     },
     "autoload" : {
         "psr-4" : {
